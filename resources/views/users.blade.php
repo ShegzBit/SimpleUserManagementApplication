@@ -38,6 +38,10 @@
             background-color: #0c7c45;
             color: #ffffff;
         }
+
+        .logout-row {
+            margin: 20px 0;
+        }
     </style>
 </head>
 <body>
@@ -47,6 +51,18 @@
     <h2 class="mb-4 text-center fw-bold memcol-green">
         MEMCOL — Users
     </h2>
+
+    <div class="logout-row">
+        <div class="d-flex justify-content-end">
+            <form method="POST" action="{{ route('logout') }}">
+                @csrf
+                <button class="btn btn-lg btn-outline-danger">
+                    Logout
+                </button>
+            </form>
+        </div>
+    </div>
+
 
     @if(session('success'))
         <div class="alert alert-success text-center">

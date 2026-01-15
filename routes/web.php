@@ -22,6 +22,7 @@ Route::middleware(['auth'])->group(function () {
     Route::put('update-user', [UserController::class, 'update'])->name('users.update');
     Route::delete('delete-user/{id}', [UserController::class, 'delete'])->name('users.delete');
     Route::get('edit-user/{id}', [UserController::class, 'edit'])->name('users.edit');
+    Route::post('logout', [AuthController::class, 'logout'])->name('auth.logout');
 });
 
 // Route::get('/dashboard', function () {
